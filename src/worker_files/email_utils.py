@@ -12,7 +12,7 @@ SMTP_PORT = 587
 SMTP_USERNAME = "secretary.daj@gmail.com"
 SMTP_PASSWORD = "oowd gzoj oaqz rvod"
 SMTP_FROM = "secretary.daj@gmail.com"
-DEFAULT_TO = "rijalkaushal2@gmail.com"
+DEFAULT_TO = "acharyaprabin1025y@gmail.com"
 
 async def _send_email_async(subject: str, content: str, to_address: str):
     msg = EmailMessage()
