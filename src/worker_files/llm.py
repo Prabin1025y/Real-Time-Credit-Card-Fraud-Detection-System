@@ -4,7 +4,7 @@ import re
 from openai import OpenAI
 
 # Temporary hardcoded config (replace with settings/env later)
-_LLM_API_KEY = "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"
+_LLM_API_KEY = "your api key"
 _LLM_MODEL = "openai/gpt-oss-20b"
 _LLM_BASE_URL = "https://api.groq.com/openai/v1"  # optional; set to None if not needed
 
