@@ -5,6 +5,7 @@ from fastapi.responses import JSONResponse
 from src.config.settings import get_settings
 from src.api.routes.health_router import router as health_router
 from src.api.routes.predict_router import router as predict_router
+from src.utils.redis_client import bootstrap_redis
 
 settings = get_settings()
 
@@ -20,6 +21,8 @@ def create_app() -> FastAPI:
 
     app.include_router(health_router, prefix="/api/v1")
     app.include_router(predict_router, prefix="/api/v1")
+    
+    # bootstrap_redis()
 
     return app
 

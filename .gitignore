@@ -88,3 +88,5 @@ target/
 
 # Mypy cache
 .mypy_cache/
+
+fraud_model_SMOTE_improved.joblib
